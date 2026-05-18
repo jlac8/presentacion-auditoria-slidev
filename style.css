@@ -1,0 +1,302 @@
+/* ============================================================ */
+/* Estilos globales — Presentación Auditoría de Sistemas         */
+/* ============================================================ */
+
+/* === SOLUCIONES ESPECÍFICAS basadas en inspección DOM === */
+
+/* 1. Panel TOC = #slidev-goto-dialog (diálogo "ir a slide" de Slidev). */
+#slidev-goto-dialog {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* 2. Franja blanca abajo = body/letterboxing. Fondo plomo claro en todo. */
+html,
+body,
+#__slidev,
+#slidev-app,
+.slidev-app,
+.slidev-page,
+.slidev-page-container,
+[class^="slidev-page-"] {
+  background: #f1f5f9 !important;
+}
+
+:root {
+  --primary: #0f172a;
+  --primary-soft: #475569;
+  --accent: #3b82f6;
+  --accent-deep: #1e40af;
+  --surface: #ffffff;
+  --surface-soft: #f8fafc;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --text-soft: #475569;
+  --text-muted: #64748b;
+}
+
+.slidev-layout {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background: linear-gradient(180deg, #fafbfc 0%, #f1f5f9 100%);
+  color: var(--text);
+  padding: 2.25rem 2.75rem;
+}
+
+/* Tipografía */
+.slidev-layout h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-size: 2.25rem;
+  margin-bottom: 1.25rem;
+  margin-top: 0;
+  color: var(--primary);
+  line-height: 1.2;
+  padding: 0.15em 0;
+  overflow: visible;
+}
+
+.slidev-layout h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.slidev-layout h3 {
+  font-weight: 700;
+}
+
+.slidev-layout p {
+  line-height: 1.65;
+  color: var(--text-soft);
+}
+
+/* Quitar excesivo margen superior por defecto */
+.slidev-layout > h1:first-child {
+  margin-top: 0;
+}
+
+/* Layout: section (separadores) */
+.slidev-layout.section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+  padding: 4rem;
+}
+
+.slidev-layout.section h1 {
+  color: white;
+  font-size: 3.5rem;
+}
+
+.slidev-layout.section p {
+  color: #cbd5e1;
+  font-size: 1.25rem;
+}
+
+/* Tablas */
+.slidev-layout table {
+  font-size: 0.9rem;
+  border-collapse: collapse;
+}
+
+.slidev-layout table th {
+  background: var(--surface-soft);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-soft);
+}
+
+/* Mermaid containers */
+.slidev-layout .mermaid {
+  display: flex;
+  justify-content: center;
+}
+
+/* Listas un poco más cómodas */
+.slidev-layout ul li,
+.slidev-layout ol li {
+  line-height: 1.6;
+}
+
+/* Links */
+.slidev-layout a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.slidev-layout a:hover {
+  text-decoration: underline;
+}
+
+/* Scrollbars sutiles */
+.slidev-layout ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.slidev-layout ::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+/* Transiciones suaves */
+.slidev-vclick-target {
+  transition: opacity 200ms ease;
+}
+
+/* =========================================================== */
+/* Ocultar TODO el chrome de Slidev y elementos persistentes    */
+/* =========================================================== */
+
+/* Slidev controls (botones de info, modo oscuro, presenter, etc.) */
+.slidev-nav-controls,
+.slidev-icon-btn-bar,
+.slidev-bar-bottom,
+.slidev-page-number,
+.slidev-info-btn,
+.slidev-controls,
+.slidev-presenter-controls,
+.slidev-presenter-mini,
+.slidev-toc,
+.slidev-controller,
+.slidev-progress,
+.slidev-nav,
+.slidev-print-control,
+.slidev-overview-button,
+.print-button,
+#slidev-controls,
+nav.slidev-nav-controls,
+.slidev-page > nav,
+.slidev-page > footer,
+.slidev-layout > nav,
+.slidev-layout > footer,
+.slidev-page footer,
+.slidev-layout footer {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Tema apple-basic: ocultar cualquier elemento de header/footer/nav del tema */
+.slidev-page [class*="apple-bottom"],
+.slidev-page [class*="apple-footer"],
+.slidev-page [class*="apple-header"],
+.slidev-page [class*="apple-nav"],
+.slidev-page [class*="apple-banner"],
+.slidev-page [class*="apple-title-bar"],
+.slidev-layout [class*="apple-bottom"],
+.slidev-layout [class*="apple-footer"],
+.slidev-layout [class*="apple-header"],
+.slidev-layout [class*="apple-nav"],
+.slidev-layout [class*="apple-banner"],
+.slidev-layout [class*="apple-title-bar"],
+[class*="apple-basic-bottom"],
+[class*="apple-basic-header"],
+[class*="apple-basic-nav"],
+[class*="apple-basic-footer"] {
+  display: none !important;
+}
+
+/* Selectores genéricos para cualquier "page indicator" o "section name" */
+[class*="bottom-title"],
+[class*="page-title-small"],
+[class*="section-title-nav"],
+[class*="page-indicator"],
+[class*="section-indicator"],
+[class*="slide-title-nav"],
+.slide-number,
+.section-name {
+  display: none !important;
+}
+
+/* Pseudo-elementos del layout que algunos temas usan como footers */
+.slidev-layout::before,
+.slidev-layout::after,
+.slidev-page::before,
+.slidev-page::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Elementos fijos al fondo de la pantalla (Slidev a menudo los pone con position:fixed) */
+body > .fixed,
+body > div[class*="fixed"][class*="bottom"],
+.slidev-app > div[class*="bottom"]:not(.slidev-page),
+.slidev-app > nav,
+.slidev-app > footer {
+  display: none !important;
+}
+
+/* =========================================================== */
+/* PANEL TOC LATERAL (sidebar con lista de slides numerada)     */
+/* Es el componente PagesList/SidebarTOC de Slidev              */
+/* =========================================================== */
+.slidev-toc,
+.slidev-toc-list,
+.slidev-pages,
+.slidev-page-list,
+.slidev-pages-list,
+.slidev-sidebar,
+.slidev-quick-overview,
+.slidev-overview,
+.slidev-overview-panel,
+.slidev-side-editor,
+.slidev-pop-over,
+.slidev-popover,
+.toc-list,
+.page-list,
+[class*="slidev-toc"],
+[class*="slidev-page-list"],
+[class*="slidev-pages"],
+[class*="slidev-sidebar"],
+[class*="slidev-quick-overview"],
+[class*="slidev-overview"],
+[class*="page-nav-list"],
+[class*="nav-go-list"],
+.fixed.right-0,
+.fixed.right-1,
+.fixed.right-2,
+.fixed.right-3,
+.fixed.right-4,
+body > div[class*="fixed"][class*="right"],
+body > div[style*="position: fixed"][style*="right"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* =========================================================== */
+/* FIX letterboxing: la "franja blanca" abajo/arriba del slide  */
+/* es el body/html visible por fuera del canvas de Slidev.      */
+/* Cambiamos su color para que se integre con el slide.         */
+/* =========================================================== */
+html,
+body,
+#__slidev,
+#slidev-app,
+.slidev-app {
+  background: #f1f5f9 !important;
+}
+
+/* Quitar gradiente del layout para que coincida exactamente con el body */
+.slidev-layout {
+  background: #f1f5f9 !important;
+}
+
+/* Para el cover y la slide de gracias, mantener un fondo neutro consistente */
+.slidev-layout.cover,
+.slidev-layout.center {
+  background: #f1f5f9 !important;
+}
+
+/* Section dividers conservan su fondo oscuro */
+.slidev-layout.section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="pyBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#387EB8"/>
+      <stop offset="100%" stop-color="#366994"/>
+    </linearGradient>
+    <linearGradient id="pyYellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE052"/>
+      <stop offset="100%" stop-color="#FFC331"/>
+    </linearGradient>
+  </defs>
+  <path d="M 49.5 8 C 30 8 32 18 32 18 L 32 30 L 50 30 L 50 33 L 22 33 C 22 33 10 32 10 50 C 10 68 20 67 20 67 L 27 67 L 27 56 C 27 56 27 46 37 46 L 55 46 C 55 46 65 46 65 36 L 65 18 C 65 18 67 8 49.5 8 Z M 39 14 C 41 14 43 16 43 18 C 43 20 41 22 39 22 C 37 22 35 20 35 18 C 35 16 37 14 39 14 Z" fill="url(#pyBlue)"/>
+  <path d="M 50.5 92 C 70 92 68 82 68 82 L 68 70 L 50 70 L 50 67 L 78 67 C 78 67 90 68 90 50 C 90 32 80 33 80 33 L 73 33 L 73 44 C 73 44 73 54 63 54 L 45 54 C 45 54 35 54 35 64 L 35 82 C 35 82 33 92 50.5 92 Z M 61 86 C 59 86 57 84 57 82 C 57 80 59 78 61 78 C 63 78 65 80 65 82 C 65 84 63 86 61 86 Z" fill="url(#pyYellow)"/>
+</svg>

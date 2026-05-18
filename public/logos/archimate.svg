@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 60">
+  <rect x="5" y="5" width="90" height="14" rx="3" fill="#FFEB7F" stroke="#B8A340" stroke-width="1.2"/>
+  <rect x="5" y="23" width="90" height="14" rx="3" fill="#A6E1FA" stroke="#3F8AC2" stroke-width="1.2"/>
+  <rect x="5" y="41" width="90" height="14" rx="3" fill="#C5F1C5" stroke="#4FA84F" stroke-width="1.2"/>
+  <text x="50" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#5A4D00" text-anchor="middle">NEGOCIO</text>
+  <text x="50" y="33" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#1E4F73" text-anchor="middle">APLICACIÓN</text>
+  <text x="50" y="51" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#1E5A1E" text-anchor="middle">TECNOLOGÍA</text>
+</svg>
